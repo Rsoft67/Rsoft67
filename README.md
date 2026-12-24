@@ -1,6 +1,6 @@
 # Robin Khatib
 
-Data scientist, engineering degree in applied mathematics and data science (CY Tech, 2026). One year of work-study at
+Data scientist, engineering degree in applied mathematics and data science (CY Tech, 2026). One year at
 Banque de France on credit risk models, in Python and SQL.
 
 **Looking for a full-time position in data, AI or risk.** Available now, French citizen, ready to relocate.
